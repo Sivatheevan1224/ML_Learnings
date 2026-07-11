@@ -1,0 +1,4 @@
+artifacts_config:
+  target_storage_directory: artifacts
+  tracking_database_uri: sqlite:///mlflow.db
+  default_experiment_name: Credit_Card_Fraud_Detection_Experimentation
